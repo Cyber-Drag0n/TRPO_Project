@@ -1,0 +1,66 @@
+﻿<Window x:Class="PCWorkshopApp.WorkshopServicesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Услуги мастерской"
+        Width="1120" Height="760"
+        MinWidth="1000" MinHeight="650"
+        WindowStartupLocation="CenterScreen"
+        Background="Transparent"
+        AllowsTransparency="True"
+        WindowStyle="None"
+        ResizeMode="NoResize">
+
+    <Border CornerRadius="22" BorderThickness="1" BorderBrush="{StaticResource WindowFrameBrush}" Background="{StaticResource PageBrush}" TextElement.FontFamily="Segoe UI">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Border Background="{StaticResource PanelBrush}" BorderBrush="{StaticResource StrokeBrush}" BorderThickness="0,0,0,1" CornerRadius="22,22,0,0" Padding="24,20">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <StackPanel>
+                        <TextBlock Text="Услуги мастерской" Style="{StaticResource PageTitle}"/>
+                        <TextBlock Text="Прайс и описание услуг с ориентировочным временем выполнения."
+                                   Style="{StaticResource PageSubtitle}" Margin="0,6,0,0"/>
+                    </StackPanel>
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Top">
+                        <Button Content="Добавить услугу" Click="AddService_Click" Style="{StaticResource PrimaryRoundedButton}" Margin="0,0,10,0" MinWidth="160"/>
+                        <Button Content="Назад в меню" Click="Back_Click" Style="{StaticResource SecondaryOutlineButton}" MinWidth="150"/>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <Border Grid.Row="1" Style="{StaticResource SurfaceCard}" Margin="24">
+                <DataGrid x:Name="dgServices" Style="{StaticResource WorkshopDataGrid}" AutoGenerateColumns="False">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="ID" Binding="{Binding id_service}" Width="70"/>
+                        <DataGridTextColumn Header="Название" Binding="{Binding name}" Width="2*"/>
+                        <DataGridTextColumn Header="Описание" Binding="{Binding description}" Width="2*"/>
+                        <DataGridTextColumn Header="Цена" Binding="{Binding price, StringFormat={}{0:N2} ₽}" Width="130"/>
+                        <DataGridTextColumn Header="Время" Binding="{Binding estimated_time}" Width="140"/>
+                        <DataGridTemplateColumn Header="Действия" Width="170">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                        <Button Content="Изм." Click="EditService_Click" Style="{StaticResource SecondaryOutlineButton}" Width="70" Margin="0,0,8,0"/>
+                                        <Button Content="Удал." Click="DeleteService_Click" Style="{StaticResource SecondaryOutlineButton}" Width="70"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Border>
+
+            <Border Grid.Row="2" Background="{StaticResource PanelBrush}" BorderBrush="{StaticResource StrokeBrush}" BorderThickness="1,1,1,0" CornerRadius="0,0,22,22" Padding="16,12" Margin="24,0,24,24">
+                <TextBlock Text="Если услуги часто повторяются, единый прайс помогает менеджеру быстрее оформлять заказ и считать сумму." Style="{StaticResource PageSubtitle}"/>
+            </Border>
+        </Grid>
+    </Border>
+</Window>

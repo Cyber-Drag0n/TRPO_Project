@@ -1,0 +1,45 @@
+<Application x:Class="PCWorkshopApp.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="Windows/MainWindow.xaml">
+
+    <Application.Resources>
+        <ResourceDictionary>
+
+            <!-- Safe defaults: ensure no control can inherit an unset Foreground -->
+
+            <Style TargetType="TextBlock">
+                <Setter Property="Foreground" Value="#F8FAFC"/>
+                <Setter Property="FontFamily" Value="Segoe UI"/>
+                <Setter Property="TextWrapping" Value="Wrap"/>
+                <Setter Property="SnapsToDevicePixels" Value="True"/>
+            </Style>
+
+            <Style TargetType="Label">
+                <Setter Property="Foreground" Value="#F8FAFC"/>
+                <Setter Property="FontFamily" Value="Segoe UI"/>
+            </Style>
+
+            <Style TargetType="Button">
+                <Setter Property="Foreground" Value="#F8FAFC"/>
+            </Style>
+
+            <Style TargetType="TextBox">
+                <Setter Property="Foreground" Value="#F8FAFC"/>
+            </Style>
+
+            <Style TargetType="ComboBox">
+                <Setter Property="Foreground" Value="#F8FAFC"/>
+            </Style>
+
+            <Style TargetType="DataGrid">
+                <Setter Property="Foreground" Value="#F8FAFC"/>
+            </Style>
+
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Styles/UIColors.xaml"/>
+                <ResourceDictionary Source="Styles/ButtonStyles.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

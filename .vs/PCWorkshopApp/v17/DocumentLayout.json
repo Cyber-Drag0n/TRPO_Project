@@ -1,0 +1,463 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|c:\\users\\nurul\\downloads\\pcworkshopapp_nounsetforeground\\pcworkshopapp\\windows\\ordereditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\ordereditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\styles\\buttonstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\styles\\buttonstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\comboboxdisplayvalueconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\comboboxdisplayvalueconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\clienteditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\clienteditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\suppliereditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\suppliereditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\workshopserviceeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\workshopserviceeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\sparepartseditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\sparepartseditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\expenseseditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\expenseseditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\employeeeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\employeeeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\employeeeditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\employeeeditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\workshopserviceswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\workshopserviceswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\styles\\uicolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\styles\\uicolors.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\ordereditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\ordereditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\expenseseditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\expenseseditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\workshopserviceeditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\workshopserviceeditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\suppliereditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\suppliereditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\sparepartseditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\sparepartseditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\expenseswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\expenseswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\clienteditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\clienteditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\clientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\supplierwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\supplierwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\orderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\sparepartswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\sparepartswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\windows\\employeewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\windows\\employeewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\pcworkshopapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4ECFF916-F3BD-4AB0-99C7-F6BBCF049BD9}|PCWorkshopApp\\PCWorkshopApp.csproj|solutionrelative:pcworkshopapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ComboBoxDisplayValueConverter.cs",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\ComboBoxDisplayValueConverter.cs",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\ComboBoxDisplayValueConverter.cs",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\ComboBoxDisplayValueConverter.cs",
+              "RelativeToolTip": "PCWorkshopApp\\ComboBoxDisplayValueConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T11:33:23.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WorkshopServiceEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\WorkshopServiceEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\WorkshopServiceEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\WorkshopServiceEditWindow.xaml.cs",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\WorkshopServiceEditWindow.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAIwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T11:17:32.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SupplierEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\SupplierEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\SupplierEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\SupplierEditWindow.xaml.cs",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\SupplierEditWindow.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvy8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T11:17:13.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SparePartsEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\SparePartsEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\SparePartsEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\SparePartsEditWindow.xaml.cs",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\SparePartsEditWindow.xaml.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T11:16:42.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\OrderEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\OrderEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\OrderEditWindow.xaml.cs",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\OrderEditWindow.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T11:16:28.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExpensesEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\ExpensesEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\ExpensesEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\ExpensesEditWindow.xaml.cs",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\ExpensesEditWindow.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T11:16:11.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\EmployeeEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\EmployeeEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\EmployeeEditWindow.xaml.cs",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\EmployeeEditWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T11:16:01.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\ClientEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\ClientEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\ClientEditWindow.xaml.cs",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\ClientEditWindow.xaml.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAMwDsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T11:15:46.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ValidationHelper.cs",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\ValidationHelper.cs",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\ValidationHelper.cs",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\ValidationHelper.cs",
+              "RelativeToolTip": "PCWorkshopApp\\ValidationHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T11:14:58.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WorkshopServicesWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\WorkshopServicesWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\WorkshopServicesWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\WorkshopServicesWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\WorkshopServicesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T16:02:17.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\MainWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T14:54:37.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ButtonStyles.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Styles\\ButtonStyles.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Styles\\ButtonStyles.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Styles\\ButtonStyles.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Styles\\ButtonStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T15:48:38.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UIColors.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Styles\\UIColors.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Styles\\UIColors.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Styles\\UIColors.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Styles\\UIColors.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T16:11:03.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SparePartsEditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\SparePartsEditWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\SparePartsEditWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\SparePartsEditWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\SparePartsEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T14:55:00.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SparePartsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\SparePartsWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\SparePartsWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\SparePartsWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\SparePartsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T15:57:08.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SupplierWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\SupplierWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\SupplierWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\SupplierWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\SupplierWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T15:57:35.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\App.config",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\App.config",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\App.config",
+              "RelativeToolTip": "PCWorkshopApp\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAADeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-19T15:15:19.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\OrderWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\OrderWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\OrderWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\OrderWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T14:54:45.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\App.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\App.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\App.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T15:41:49.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderEditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\OrderEditWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\OrderEditWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\OrderEditWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\OrderEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T14:54:44.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WorkshopServiceEditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\WorkshopServiceEditWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\WorkshopServiceEditWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\WorkshopServiceEditWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\WorkshopServiceEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T16:04:51.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ExpensesWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\ExpensesWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\ExpensesWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\ExpensesWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\ExpensesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T14:54:36.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeEditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\EmployeeEditWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\EmployeeEditWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\EmployeeEditWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\EmployeeEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T14:44:49.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ClientEditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\ClientEditWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\ClientEditWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\ClientEditWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\ClientEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T14:54:19.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ClientWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\ClientWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\ClientWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\ClientWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\ClientWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T14:54:21.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ExpensesEditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\ExpensesEditWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\ExpensesEditWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\ExpensesEditWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\ExpensesEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T14:54:30.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SupplierEditWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\SupplierEditWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\SupplierEditWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\SupplierEditWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\SupplierEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T16:04:35.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EmployeeWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\EmployeeWindow.xaml",
+              "RelativeDocumentMoniker": "PCWorkshopApp\\Windows\\EmployeeWindow.xaml",
+              "ToolTip": "C:\\Users\\nurul\\Downloads\\PCWorkshopApp_NoUnsetForeground\\PCWorkshopApp\\Windows\\EmployeeWindow.xaml",
+              "RelativeToolTip": "PCWorkshopApp\\Windows\\EmployeeWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-19T14:54:27.95Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

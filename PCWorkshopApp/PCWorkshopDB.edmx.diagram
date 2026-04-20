@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="4390482e5d0646e6a2da05acf0b9aac4" Name="Diagram1" ZoomLevel="67">
+        <EntityTypeShape EntityType="PCWorkshopDBModel.Clients" Width="1.5" PointX="3.5" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="PCWorkshopDBModel.Employees" Width="1.5" PointX="0.875" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="PCWorkshopDBModel.Expenses" Width="1.5" PointX="6.125" PointY="10.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="PCWorkshopDBModel.Orders" Width="1.5" PointX="7.125" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="PCWorkshopDBModel.Orders_Services" Width="1.5" PointX="6.625" PointY="2.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PCWorkshopDBModel.Orders_SpareParts" Width="1.5" PointX="9.625" PointY="2.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PCWorkshopDBModel.OrderStatuses" Width="1.5" PointX="1.125" PointY="6.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PCWorkshopDBModel.Payments" Width="1.5" PointX="9.875" PointY="6.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="PCWorkshopDBModel.Reviews" Width="1.5" PointX="3.625" PointY="8.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="PCWorkshopDBModel.SpareParts" Width="1.5" PointX="8.875" PointY="9.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="PCWorkshopDBModel.Suppliers" Width="1.5" PointX="0.875" PointY="9.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="PCWorkshopDBModel.WorkshopServices" Width="1.5" PointX="3.75" PointY="2.125" IsExpanded="true" />
+        <AssociationConnector Association="PCWorkshopDBModel.FK_Orders_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="PCWorkshopDBModel.FK_Reviews_Clients" ManuallyRouted="false" />
+        <AssociationConnector Association="PCWorkshopDBModel.FK_Expenses_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="PCWorkshopDBModel.FK_Orders_Employees" ManuallyRouted="false" />
+        <AssociationConnector Association="PCWorkshopDBModel.FK_Orders_OrderStatuses" ManuallyRouted="false" />
+        <AssociationConnector Association="PCWorkshopDBModel.FK_Orders_Services_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="PCWorkshopDBModel.FK_Orders_SpareParts_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="PCWorkshopDBModel.FK_Payments_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="PCWorkshopDBModel.FK_Orders_Services_WorkshopServices" ManuallyRouted="false" />
+        <AssociationConnector Association="PCWorkshopDBModel.FK_Orders_SpareParts_SpareParts" ManuallyRouted="false" />
+        <AssociationConnector Association="PCWorkshopDBModel.FK_SpareParts_Suppliers" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
